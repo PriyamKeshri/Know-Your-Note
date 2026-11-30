@@ -1,0 +1,20 @@
+<resources>
+    <!--
+      The name on the launch screen itself, rather than on a second screen after it.
+
+      android:windowSplashScreenBrandingImage is the platform's own slot for this — drawn at the
+      bottom of the system splash — so nothing extra is shown and nothing flashes twice. It exists
+      only from API 31, which is why this override lives in values-v31: on Android 8 to 11 the
+      splash is drawn by the compat library, which has no branding slot, and the mark alone shows
+      there as before.
+    -->
+    <style name="Theme.NoteAdjudicator.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_badge</item>
+        <item name="postSplashScreenTheme">@style/Theme.NoteAdjudicator</item>
+        <!--
+          No branding image. The badge in the icon slot already carries the name in both scripts
+          and the acronym spelled out, so a wordmark underneath would say all of it twice.
+        -->
+    </style>
+</resources>

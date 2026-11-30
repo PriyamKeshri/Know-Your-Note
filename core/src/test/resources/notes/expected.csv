@@ -1,0 +1,16 @@
+# file,denominationId,truthCm2,truthPercent,expectedVerdict
+100_new_soiled_00.png,100_new,93.72,100.0,FULL_VALUE
+100_new_corner_loss_08.png,100_new,92.61,98.82,FULL_VALUE
+100_new_ragged_tear_35.png,100_new,60.86,64.94,HALF_VALUE
+100_new_hole_30.png,100_new,71.5,76.29,HALF_VALUE
+100_new_clean_tear_65.png,100_new,32.71,34.9,REJECTED
+200_soiled_00.png,200,96.36,100.0,FULL_VALUE
+200_burnt_15.png,200,81.33,84.4,FULL_VALUE
+200_ragged_tear_45.png,200,53.91,55.95,HALF_VALUE
+200_split_30.png,200,67.4,69.94,HALF_VALUE
+200_clean_tear_70.png,200,28.83,29.91,REJECTED
+500_soiled_00.png,500,99.0,100.0,FULL_VALUE
+500_corner_loss_10.png,500,97.2,98.18,FULL_VALUE
+500_burnt_42.png,500,59.5,60.1,HALF_VALUE
+500_ragged_tear_55.png,500,43.59,44.03,HALF_VALUE
+500_hole_62.png,500,27.19,27.46,REJECTED

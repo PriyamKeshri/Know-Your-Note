@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+      A rupee sign inside the measuring frame: the two ideas the app is about, currency and
+      measurement, in two elements that both survive being shrunk to a launcher icon.
+
+      The glyph outline is taken from DejaVu Sans Bold (Bitstream Vera / DejaVu licence, free to
+      use and redistribute including derivative works) rather than a system font, so nothing here
+      is encumbered. Both marks sit inside a circle of radius 33 about the centre, the safe zone an
+      adaptive icon mask can crop to.
+    -->
+
+    <path
+        android:fillColor="#2F4FA8"
+        android:pathData="M40.09 41.44 42.09 37.00H67.91L65.96 41.44H58.76Q59.49 42.72 59.76 44.40H67.91L65.96 48.84H59.65Q59.26 50.60 58.28 51.92Q56.64 54.08 53.36 55.10Q55.16 55.51 56.60 56.97Q58.03 58.43 59.47 61.34L64.23 71.00H54.89L50.74 62.55Q49.49 60.00 48.20 59.07Q46.92 58.13 44.78 58.13H41.36V52.08H45.98Q48.74 52.08 49.95 50.55Q50.54 49.80 50.83 48.84H40.09L42.09 44.40H50.77Q50.47 43.56 49.95 42.90Q48.74 41.44 45.98 41.44Z" />
+
+    <path
+        android:strokeColor="#3A5CC4"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:pathData="M28,42 V33 H37 M71,33 H80 V42 M80,66 V75 H71 M37,75 H28 V66" />
+</vector>

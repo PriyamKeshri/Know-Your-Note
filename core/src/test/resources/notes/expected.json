@@ -1,0 +1,122 @@
+[
+  {
+    "denomination": "100_new",
+    "damage": "soiled",
+    "truthCm2": 93.72,
+    "truthPercent": 100.0,
+    "expectedVerdict": "FULL_VALUE",
+    "file": "100_new_soiled_00.png"
+  },
+  {
+    "denomination": "100_new",
+    "damage": "corner_loss",
+    "truthCm2": 92.61,
+    "truthPercent": 98.82,
+    "expectedVerdict": "FULL_VALUE",
+    "file": "100_new_corner_loss_08.png"
+  },
+  {
+    "denomination": "100_new",
+    "damage": "ragged_tear",
+    "truthCm2": 60.86,
+    "truthPercent": 64.94,
+    "expectedVerdict": "HALF_VALUE",
+    "file": "100_new_ragged_tear_35.png"
+  },
+  {
+    "denomination": "100_new",
+    "damage": "hole",
+    "truthCm2": 71.5,
+    "truthPercent": 76.29,
+    "expectedVerdict": "HALF_VALUE",
+    "file": "100_new_hole_30.png"
+  },
+  {
+    "denomination": "100_new",
+    "damage": "clean_tear",
+    "truthCm2": 32.71,
+    "truthPercent": 34.9,
+    "expectedVerdict": "REJECTED",
+    "file": "100_new_clean_tear_65.png"
+  },
+  {
+    "denomination": "200",
+    "damage": "soiled",
+    "truthCm2": 96.36,
+    "truthPercent": 100.0,
+    "expectedVerdict": "FULL_VALUE",
+    "file": "200_soiled_00.png"
+  },
+  {
+    "denomination": "200",
+    "damage": "burnt",
+    "truthCm2": 81.33,
+    "truthPercent": 84.4,
+    "expectedVerdict": "FULL_VALUE",
+    "file": "200_burnt_15.png"
+  },
+  {
+    "denomination": "200",
+    "damage": "ragged_tear",
+    "truthCm2": 53.91,
+    "truthPercent": 55.95,
+    "expectedVerdict": "HALF_VALUE",
+    "file": "200_ragged_tear_45.png"
+  },
+  {
+    "denomination": "200",
+    "damage": "split",
+    "truthCm2": 67.4,
+    "truthPercent": 69.94,
+    "expectedVerdict": "HALF_VALUE",
+    "file": "200_split_30.png"
+  },
+  {
+    "denomination": "200",
+    "damage": "clean_tear",
+    "truthCm2": 28.83,
+    "truthPercent": 29.91,
+    "expectedVerdict": "REJECTED",
+    "file": "200_clean_tear_70.png"
+  },
+  {
+    "denomination": "500",
+    "damage": "soiled",
+    "truthCm2": 99.0,
+    "truthPercent": 100.0,
+    "expectedVerdict": "FULL_VALUE",
+    "file": "500_soiled_00.png"
+  },
+  {
+    "denomination": "500",
+    "damage": "corner_loss",
+    "truthCm2": 97.2,
+    "truthPercent": 98.18,
+    "expectedVerdict": "FULL_VALUE",
+    "file": "500_corner_loss_10.png"
+  },
+  {
+    "denomination": "500",
+    "damage": "burnt",
+    "truthCm2": 59.5,
+    "truthPercent": 60.1,
+    "expectedVerdict": "HALF_VALUE",
+    "file": "500_burnt_42.png"
+  },
+  {
+    "denomination": "500",
+    "damage": "ragged_tear",
+    "truthCm2": 43.59,
+    "truthPercent": 44.03,
+    "expectedVerdict": "HALF_VALUE",
+    "file": "500_ragged_tear_55.png"
+  },
+  {
+    "denomination": "500",
+    "damage": "hole",
+    "truthCm2": 27.19,
+    "truthPercent": 27.46,
+    "expectedVerdict": "REJECTED",
+    "file": "500_hole_62.png"
+  }
+]

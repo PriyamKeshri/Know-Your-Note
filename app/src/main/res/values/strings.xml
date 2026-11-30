@@ -1,0 +1,364 @@
+<resources>
+    <!-- Launcher label only; nothing else in the app reads it.
+         Previously MAAN (मान — value, measure; an acronym for Measurement And Adjudication of
+         Notes), chosen to sit alongside the Reserve Bank's own short names. Renamed because a
+         plain-English name says what the app is for to an operator who has never seen it, where
+         an acronym has to be explained first. -->
+    <string name="app_name">Know Your Note</string>
+
+    <string name="home_title">Select banknote type</string>
+    <string name="home_eligibility">All notes are eligible for exchange</string>
+    <string name="home_subtitle">Select the category the note falls under. The Reserve Bank treats
+        the four categories differently; only one is adjudicated by measurement.</string>
+
+    <!-- ============================ Soiled ============================ -->
+    <string name="soiled_title">Soiled banknote</string>
+    <string name="soiled_short">Dirty or worn, or two pieces of the same note pasted together</string>
+    <string name="soiled_badge">Full value</string>
+    <string name="soiled_i_title">Type I</string>
+    <string name="soiled_i_body">A banknote that has become dirty due to wear and tear on account of
+        normal usage.</string>
+    <string name="soiled_ii_title">Type II</string>
+    <string name="soiled_ii_body">A banknote that has two pieces pasted together, wherein both the
+        pieces presented belong to the same note and form the entire note.</string>
+    <string name="soiled_headline">Worth 100% of its face value</string>
+    <string name="soiled_explainer">Soiling affects a note\'s appearance, not its area. Every part
+        of the note is present, so there is nothing to measure and no part of its value is
+        withheld. The note is exchanged at full face value however dirty, faded or limp it has
+        become.</string>
+    <string name="soiled_where">Exchange at the counter of any bank branch.</string>
+    <string name="soiled_boundary">If any portion of the note is missing, or it is composed of more
+        than two pieces, it is not soiled but mutilated, and its value must be determined by
+        measurement.</string>
+
+    <!-- ============================ Mutilated ============================ -->
+    <string name="mutilated_title">Mutilated banknote</string>
+    <string name="mutilated_short">A portion missing, more than two pieces, or mismatched halves</string>
+    <string name="mutilated_badge">Needs measuring</string>
+    <string name="mutilated_i_title">Type I — a portion is missing</string>
+    <string name="mutilated_i_body">A banknote of which a portion is missing.</string>
+    <string name="mutilated_ii_title">Type II — more than two pieces</string>
+    <string name="mutilated_ii_body">A banknote which is composed of more than two pieces.</string>
+    <string name="mutilated_iii_title">Type III — mismatched banknote</string>
+    <string name="mutilated_iii_body">A mutilated note which has been formed by joining a half note
+        of any one note to a half note of another note. A mismatched note can be identified on the
+        basis of number, signature etc. and/or after examining other security features.</string>
+    <string name="tier_fifty_plus">₹50 and above</string>
+    <string name="tier_below_fifty">Below ₹50 — ₹10 and ₹20</string>
+    <string name="tier_more_than_half">More than 50%</string>
+    <string name="tier_half_or_less">50% or less</string>
+    <string name="tier_full">Full value</string>
+    <string name="tier_half">Half value</string>
+    <string name="tier_none">No value</string>
+    <string name="tier_more_than_80">More than 80%</string>
+    <string name="tier_40_to_80">40% to 80%</string>
+    <string name="tier_less_than_40">Less than 40%</string>
+    <string name="tier_two_piece_note">These bands read the single largest undivided piece. One
+        exception: a note of ₹50 or above in two pieces of the same note, each measuring 40% or
+        more, is refunded in full.</string>
+    <string name="mutilated_pick">Select the applicable type. The camera opens on selection.</string>
+    <!-- Three actions, not a paragraph. This is read standing at a counter with a damaged note
+         in hand, so each line is one thing to do. The old wording also ended by explaining that
+         only the largest piece counts, which the tier note immediately below already says. -->
+    <string-array name="mutilated_shoot_steps">
+        <item>Place the note flat on a plain, evenly lit surface that is distinctly darker than
+            the note. A pale surface understates the area measured.</item>
+        <item>Align the surviving edges of the note with the rectangle on the screen. The rectangle
+            serves as the scale.</item>
+        <item>Separate the pieces within the rectangle. Pieces that touch or overlap are measured
+            as one.</item>
+    </string-array>
+
+    <!-- A tip rather than a fourth step: it applies only when the light is poor, and step 1 already
+         asks for even lighting, which a torch held close will defeat. -->
+    <string name="tip_label">Tip</string>
+    <string name="mutilated_shoot_tip">In poor light, switch on the device torch. Avoid glare on the
+        note.</string>
+
+    <string name="mismatched_confirm_title">Do the halves carry different serial numbers?</string>
+    <string name="mismatched_confirm_body" formatted="false">A mismatched note is adjudicated as two
+        notes rather than one: each half is assessed in its own right, so two halves each surviving
+        at 40%–80% together come to full face value. This applies only where the halves are from
+        two different notes.</string>
+    <string name="mismatched_confirm_check">Verify the serial numbers, signatures and security
+        features on both halves before continuing; the app cannot read them. If the halves share a
+        serial number they are a single note, and must be measured as Type I or Type II
+        instead.</string>
+    <string name="mismatched_confirm_yes">The serial numbers differ</string>
+    <string name="mismatched_confirm_no">Cancel</string>
+    <string name="mismatched_shoot">Photograph the note as presented; do not separate the halves.
+        Place it flat inside the rectangle. After measurement, mark the join by dragging the line
+        onto it, and each side is then valued as a separate note.</string>
+    <string name="mismatched_result_note" formatted="false">Adjudicated as two notes, on the
+        operator\'s confirmation that the halves carry different serial numbers. The app does not
+        read serial numbers. If the halves share one, they are a single note and this figure is
+        approximately double the amount owed — measure it as Type I or Type II instead.</string>
+    <string name="mismatched_exceeds">The two halves measure %1$s cm² together, more than one %2$s
+        note\'s %3$s cm². Two halves cannot exceed the area of a single note, so the pieces have
+        overlapped or extended beyond the rectangle. Photograph the note again with a clear gap
+        between the pieces before relying on this figure.</string>
+
+    <string name="twopiece_title">Are both pieces from the same note?</string>
+    <string name="twopiece_body">Two pieces were measured. Where a note of ₹50 or above is
+        presented as two pieces of the same note and each piece measures 40% or more of the
+        note\'s area, the Note Refund Rules allow the claim to be refunded at full value rather
+        than on the largest piece alone.</string>
+    <string name="twopiece_check">Check the serial numbers on both pieces before answering. The
+        app cannot read them. Matching numbers mean one note; differing numbers mean two
+        different notes, which are adjudicated separately as a mismatched note.</string>
+    <string name="twopiece_same">Same note</string>
+    <string name="twopiece_different">Two different notes</string>
+    <string name="twopiece_result_note" formatted="false">Paid in full: this is one note in two
+        pieces, each measuring 40% or more of it, on the operator\'s confirmation that both pieces
+        carry the same serial number. The app does not read serial numbers. If the pieces
+        belong to two different notes, this is a mismatched note and each piece is a claim in its
+        own right.</string>
+    <string name="twopiece_by_largest">On the largest piece alone this note would have been valued
+        at ₹%1$d. It is paid in full instead because the smaller piece also reaches 40%% of the
+        note.</string>
+    <string name="twopiece_uncertain" formatted="false">A piece sits close enough to the 40% line
+        that the measurement\'s own uncertainty spans it: on the low reading this note pays half
+        value instead. Have an officer confirm the smaller piece.</string>
+    <string name="twopiece_exceeds">The two pieces measure %1$s cm² together, more than one %2$s
+        note\'s %3$s cm². Two pieces of one note cannot exceed it, so they have overlapped or
+        extended beyond the rectangle. Photograph the note again with a clear gap between the
+        pieces before relying on this figure.</string>
+    <!-- "It does not" in the previous wording had no clear antecedent — the note? the piece? -->
+    <string name="twopiece_not_qualified">This note would be paid in full only if both pieces
+        measured 40%% or more of it. The smaller measures %1$s, so the note is valued on
+        its largest undivided piece.</string>
+
+    <!-- ============================ Imperfect ============================ -->
+    <string name="imperfect_title">Imperfect banknote</string>
+    <string name="imperfect_short">Obliterated, washed, altered or indecipherable</string>
+    <string name="imperfect_badge">Bank decides</string>
+    <string name="imperfect_body">A note which is wholly or partially obliterated, shrunk, washed,
+        altered or indecipherable, but does not include a mutilated note.</string>
+    <string name="imperfect_handling">An imperfect note is eligible for exchange, but its value
+        cannot be determined by measuring area, as no portion of the note is missing. It must be
+        presented at a bank branch for adjudication.</string>
+
+    <!-- ============================ Special procedure ============================ -->
+    <string name="special_title">Special procedure</string>
+    <string name="special_short">Brittle, burnt, charred or stuck together</string>
+    <string name="special_badge">Do not handle</string>
+    <string name="special_body">A note which has turned extremely brittle, is badly burnt, charred
+        or inseparably stuck together, and cannot withstand further handling.</string>
+    <string name="special_warning">Do not flatten, press, separate or photograph this note against
+        the scale. Further handling may destroy the evidence on which its value depends.</string>
+    <string name="special_handling">Leave the note undisturbed, in its existing container where
+        possible. Notes under this procedure are tendered to an RBI issue office and are not
+        adjudicated at a bank counter.</string>
+
+    <string name="disclaimer">Indicative measurement only — this is a beta version of the app.
+        Final adjudication of a damaged note rests with the banks or Issue Office of RBI.</string>
+
+    <string name="about_heading">About</string>
+    <string name="about_body">Know Your Note measures a mutilated banknote against the Reserve Bank
+        of India (Note Refund) Rules, 2009.</string>
+    <string name="about_author">Developed by Priyam Keshri</string>
+    <string name="about_email">priyamkeshri@outlook.com</string>
+    <!-- The build is read from the package the same way the report reads it, so a screenshot of
+         this section and a report from the same device can never disagree about which build
+         produced a figure. -->
+    <string name="about_version">Version %1$s</string>
+    <string name="about_version_unknown">unknown</string>
+
+    <!-- Shown directly under the payout on every result. The misconception this guards against
+         forms at the moment a rupee figure appears, not when the app is opened, so it sits beside
+         the figure rather than on a screen the operator passes through once. "genuineness" is the
+         Reserve Bank's own word (Note Refund Rules, on deciding "the genuineness or otherwise" of
+         a note from its security features). -->
+    <string name="ficn_result_note">This is an area measurement. It does not establish that the
+        note is genuine and does not detect forged or counterfeit notes (FICN).</string>
+    <string name="security_features_prompt">To know more about the design and security features of
+        banknotes, please refer to</string>
+    <string name="security_features_url">https://indiancurrency.rbi.org.in/</string>
+
+    <!-- Section headings and controls. These were literals in the Composables, which meant the
+         whole navigational surface of the app was untranslatable while the body copy beside it
+         was not. -->
+    <string name="soiled_why_heading">Why it keeps its full value</string>
+    <string name="soiled_where_heading">Where to exchange it</string>
+    <string name="soiled_measure_instead">Measure it as a mutilated note</string>
+    <string name="mutilated_before_heading">Before photographing the note</string>
+    <string name="mutilated_tiers_heading">How the value is decided</string>
+    <string name="imperfect_what_heading">What counts as imperfect</string>
+    <string name="imperfect_happens_heading">What happens to it</string>
+    <string name="special_what_heading">What counts as a special procedure</string>
+    <string name="special_todo_heading">What to do with it</string>
+
+    <string name="trivia_title">Did you know?</string>
+    <string name="trivia_previous">Previous fact</string>
+    <string name="trivia_next">Next fact</string>
+    <string name="trivia_button_description">Show a fact about note exchange</string>
+
+    <string name="denomination_dialog_title">Select denomination</string>
+    <string name="denomination_dialog_body">The denomination determines the amount payable. Select
+        the note presented for exchange; its printed value is read during alignment and flagged if
+        it differs from the selection.</string>
+    <string name="denomination_common">Most common</string>
+    <string name="denomination_other">Other denominations</string>
+    <string name="denomination_prompt">Select the denomination of the note presented</string>
+    <string name="denomination_mismatch">This note reads ₹%1$d — select ₹%1$d below</string>
+
+    <!-- Result screen -->
+    <string name="verdict_full">FULL VALUE</string>
+    <string name="verdict_half">HALF VALUE</string>
+    <!-- The banner states the outcome and nothing else. A refused claim is worth nothing, and
+         says so the same way any other rejection does; why it was refused is the sentence below
+         it, and the rule relied on is in the saved report. -->
+    <string name="verdict_rejected">REJECTED — NO VALUE</string>
+    <string name="verdict_two_notes">TWO NOTES — VALUED SEPARATELY</string>
+    <string name="verdict_nothing">NOTHING MEASURED</string>
+
+    <!-- Nothing in the frame is big enough to be a banknote. Not a rejected claim — no claim was
+         measured — so the result must not carry a verdict colour or a payable amount. -->
+    <!-- Flattening is named first because a bent edge is the commonest reason a reading lands
+         short, and it is the one cause the operator can fix on the spot. The app cannot detect a
+         curl — see the note on Quality in NoteSegmenter — so this is where it is addressed. -->
+    <string name="result_uncertain">The measurement is uncertain enough to fall on either side of
+        a statutory threshold, so this verdict is not safe to act on. Check the note is lying
+        completely flat — a bent or curled edge measures short — then photograph it again on a
+        plain dark surface, or refer the note to an officer.</string>
+
+    <string name="verdict_no_note">NO BANKNOTE IN THE FRAME</string>
+    <!-- Declared in more than two pieces, but they are touching. The largest undivided piece has
+         not been observed, so no value follows and none is offered. -->
+    <string name="result_pieces_touching_hint">This note was declared to be in more than two
+        pieces, but they are lying against each other, so the camera sees one sheet. Only the
+        largest single piece counts towards the value, and it cannot be measured while the pieces
+        are touching. Separate them so the gaps are visible and photograph the note again.</string>
+    <string name="result_no_note_hint">Nothing inside the rectangle is large enough to be a
+        banknote. Lay the note flat inside the frame, with its surviving edges to the outline, and
+        photograph it again.</string>
+
+    <!-- The rectangle is the scale, so an object that runs past it has not been scaled. The share
+         of the note that survives cannot be worked out from a capture like this, and the app must
+         not publish one. -->
+    <string name="result_untrusted_hint">This capture is not reliable enough to value the note.
+        The reason is given below. Photograph the note again before any amount is paid.</string>
+    <!-- The app has no way to establish that what it measured was currency. Text is the weakest
+         available proxy and the only one in the record: a banknote carries printing across its
+         whole face, and a capture that yields none is not evidence of a forgery but the absence of
+         any evidence that a banknote was photographed. -->
+    <!-- The overpaying case: a note taped back together and presented as Type I reads as one
+         large intact piece and would be paid the full ladder on an outline that is really several
+         pieces. The app does not say how many pieces; it says it can see a join and stops. -->
+    <!-- The object filled the frame but is not note-shaped. Said in terms of the thing on the
+         desk, not of aspect ratios: the operator's fix is to photograph the right object. -->
+    <string name="result_wrong_shape_hint">What was photographed fills the frame but is not the
+        shape of this banknote, so it has not been measured. Check that the correct note is in the
+        frame and that the right denomination is selected.</string>
+    <string name="result_join_seen_hint">A line runs across this note where two pieces appear to
+        meet, but the pieces were measured as one. Photograph the note again with the pieces
+        separated, or refer it to an officer.</string>
+    <string name="result_no_printing_hint">No printing was found anywhere in the frame, so the app
+        cannot establish that a banknote was photographed. No value is given.</string>
+    <!-- Shown beneath a figure, not instead of one. The note is adjudicated on the photograph
+         that was taken, and this says what that photograph could and could not see. The direction
+         matters and is stated: whatever lay outside the rectangle was not counted, so the figure
+         is low rather than high, and the error is against the claimant. -->
+    <string name="result_overfilled_hint">Part of the note lay outside the rectangle and was not
+        counted, so this figure covers only what was inside it and reads low. Photograph the note
+        again with the whole of it inside the outline before the amount is paid.</string>
+
+    <string name="result_saved">Saved to %1$s</string>
+    <string name="action_retake">Retake</string>
+    <string name="action_save_report">Save report</string>
+    <string name="action_share">Share</string>
+    <string name="seam_heading">Drag the line onto the join</string>
+    <string name="seam_half">Half %1$d</string>
+    <string name="seam_explainer">The halves are joined, so the app sees one sheet. Put the line
+        where the serial number changes; each side is then valued as its own note.</string>
+    <string name="seam_left">◀ Half 1  %1$s cm²</string>
+    <string name="seam_right">Half 2  %1$s cm² ▶</string>
+    <string name="metric_printed">Printed on the note</string>
+    <string name="result_total_payable">Total payable</string>
+    <string name="result_payable">Payable ₹%1$d  ·  %2$s</string>
+
+    <string name="metric_largest_piece">Largest undivided piece</string>
+    <string name="metric_share">Share of full note</string>
+    <string name="metric_damage">Damage (area not counted)</string>
+    <string name="metric_range">Measurement range</string>
+    <string name="metric_full_area">Full note area</string>
+    <string name="metric_full_needs">Full value needs</string>
+    <string name="metric_half_needs">Half value needs</string>
+    <!-- Table 2, rule 8(2): full value above 80% of the area. -->
+    <string name="metric_full_needs_value_80">≥ %1$d cm² (&gt;80%%)</string>
+    <!-- Table 1, rule 8(1): below ₹50 the single threshold is above 50% of the area. -->
+    <string name="metric_full_needs_value_50">≥ %1$d cm² (&gt;50%%)</string>
+    <string name="metric_half_needs_value">≥ %1$d cm² (40–80%%)</string>
+    <string name="metric_denomination_by">Denomination chosen by</string>
+    <string name="metric_declared_as">Damage declared as</string>
+    <string name="metric_pieces">Pieces in frame</string>
+    <string name="metric_shortfall">Short of next tier by</string>
+
+    <string name="quality_low_contrast">Note and background are close in colour. Photograph the
+        note again on a plain dark surface.</string>
+    <!-- The pale-surface case is called out separately from low contrast because the reading is
+         short rather than merely unreliable, and the operator would otherwise trust it: contrast
+         reads healthy while the note's own unprinted paper is being counted as desk. -->
+    <string name="quality_surface_pale">The surface behind the note is nearly as pale as the note
+        itself, so parts of the note with no printing on them have not been counted and this area
+        reads low. Photograph the note again on a dark surface before relying on this figure.</string>
+    <string name="quality_overfilled">The frame is almost entirely filled. Verify that the note is
+        aligned to the frame and does not extend beyond it.</string>
+    <string name="quality_nothing">Very little was detected inside the frame.</string>
+    <string name="quality_many_pieces">More than one piece is present inside the frame. Only the
+        largest undivided piece counts towards the value; notes composed of joined pieces are
+        adjudicated separately by an officer.</string>
+
+    <!-- Appearance picker. "device" rather than "phone": the wording should not assert a form
+         factor the app does not control, and "Follow the phone" was conversational where the rest
+         of the app is not. The options name what they are — a theme — rather than leaving bare
+         adjectives to be read as brightness. -->
+    <string name="appearance_title">Appearance</string>
+    <string name="appearance_description">Appearance</string>
+    <string name="appearance_system">Use the device setting</string>
+    <string name="appearance_light">Light theme</string>
+    <string name="appearance_dark">Dark theme</string>
+
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Rule 6(3) bars. The app cannot read a slogan or judge intent, so these are never applied
+         automatically; the operator declares them and the result says so.
+
+         None of this wording cites a rule number. The person holding the note is usually not the
+         officer, and being told a claim failed "under rule 6(3)(iii)" tells them nothing about
+         what is wrong with their note. The screen says plainly why; the saved report carries the
+         statutory citation, which is where the Bank needs it. -->
+    <string name="bar_action">Refuse this claim outright</string>
+    <string name="bar_title">Refuse this claim outright?</string>
+    <string name="bar_body">Some claims must be refused whatever the note measures. Choose the
+        reason that applies. The measurement is kept on the report; only the outcome and the
+        amount payable change.</string>
+    <string name="bar_check">The app cannot read a slogan or judge intent. This rests on your
+        examination of the note, and the report records that it was your declaration.</string>
+    <string name="bar_cancel">Cancel</string>
+
+    <!-- What each ground means in practice, shown under its heading in place of a rule number. -->
+    <string name="bar_hint_political">Words or images have been added to the note that carry a
+        political or religious message, or promote a person or organisation.</string>
+    <string name="bar_hint_defaced">The note was cut or altered on purpose so that more could be
+        claimed for it — not necessarily by the person presenting it.</string>
+
+    <!-- The reason as it appears on the result, written to be understood by the person whose note
+         it is. Each ground gets its own sentence: one reads "the note carries", the other "the
+         note was", and no single template fits both. -->
+    <string name="bar_reason_political">This claim is refused because the note carries words or
+        images conveying a political or religious message.</string>
+    <string name="bar_reason_defaced">This claim is refused because the note was deliberately cut,
+        defaced or altered so that more could be claimed for it.</string>
+    <string name="bar_result_note">%1$s This is not something the app can detect, and it did not
+        decide it — the operator declared it after examining the note. The measurement below is
+        kept on the record, and the report states the rule relied on.</string>
+    <string name="bar_undo">Undo refusal</string>
+
+    <string name="camera_title">Camera access needed</string>
+    <string name="camera_grant">Grant camera access</string>
+    <string name="action_back">Back</string>
+    <string name="camera_rationale">Camera access is required to photograph the note against the
+        adjudication scale. Images are processed on the device and are never uploaded.</string>
+</resources>

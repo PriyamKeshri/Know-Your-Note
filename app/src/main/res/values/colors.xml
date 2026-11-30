@@ -1,0 +1,7 @@
+<resources>
+    <!-- The badge now fills the launcher icon and carries its own paper, so the tile behind it
+         is the stamp's ink: on a circular mask the ring runs to the edge, and on a squircle the
+         corners stay ink rather than framing the badge in a second colour. -->
+    <color name="ic_launcher_background">#12161F</color>
+    <color name="splash_background">#12161F</color>
+</resources>

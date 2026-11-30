@@ -1,0 +1,34 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin incremental-compilation cache
+.kotlin/
+
+# Documents are kept out of the repository deliberately: the technical brief and the generated
+# report/deck are not part of the source, and one of them is not ours to redistribute.
+*.pdf
+*.pptx
+*.ppt
+*.docx
+
+# Fonts are licensed separately (SIL OFL) and fetched beside the badge generator rather than
+# redistributed here; see tools/logo/README.md.
+*.ttf
+tools/logo/OFL.txt
+
+# The badge generator's own output.
+tools/logo/*_logo*.png
+
+# Photographs of currency and trained weights are working data, not source.
+ml/data/
+ml/artifacts/
+
+__pycache__/
