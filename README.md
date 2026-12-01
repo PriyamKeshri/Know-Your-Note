@@ -15,6 +15,7 @@
 </p>
 
 <p align="center">
+  <a href="#screenshots"><b>Screenshots</b></a> ·
   <a href="#how-it-works"><b>How it works</b></a> ·
   <a href="#photographing-a-note"><b>Photographing a note</b></a> ·
   <a href="#the-rules-it-applies"><b>Rules</b></a> ·
@@ -32,6 +33,12 @@ to report what should be paid for it.
 > speed up and document a decision. Final adjudication of a damaged note rests with the banks or
 > Issue Office of RBI. The app does not establish that a note is genuine and does not detect
 > forged or counterfeit notes.
+
+## Screenshots
+
+| Choose the category | Steps before photographing | Select the denomination | How the value is decided |
+|:-:|:-:|:-:|:-:|
+| <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/screenshots/home-dark.png"><img src=".github/assets/screenshots/home-light.png" width="170" alt="Home screen listing the soiled, mutilated and imperfect categories"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/screenshots/steps-dark.png"><img src=".github/assets/screenshots/steps-light.png" width="170" alt="Mutilated banknote screen with the steps before photographing and the three types"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/screenshots/denomination-dark.png"><img src=".github/assets/screenshots/denomination-light.png" width="170" alt="Denomination picker"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/screenshots/value-dark.png"><img src=".github/assets/screenshots/value-light.png" width="170" alt="Value bands for notes of 50 rupees and above and below 50 rupees"></picture> |
 
 ## How it works
 
