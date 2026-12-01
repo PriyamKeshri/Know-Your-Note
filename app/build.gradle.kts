@@ -19,8 +19,8 @@ android {
         applicationId = "com.noteadjudicator.ml"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.2.0"
+        versionCode = 2
+        versionName = "1.0"
     }
 
     // 23 MB of the 62 MB APK was x86 and x86_64 native libraries, which exist for emulators and
