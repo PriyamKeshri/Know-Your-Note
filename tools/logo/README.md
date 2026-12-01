@@ -23,6 +23,13 @@ environment variables tune the result without changing code:
 
 Delete `portrait.png` and the script falls back to drawing the portrait itself.
 
+## Banner
+
+`make_banner.py` draws the README's header banner, in a light and a dark variant, into
+`.github/assets/`. It places the badge, so run `make_logo.py` first.
+
+    python3 make_banner.py
+
 ## Fonts
 
 Two fonts are needed beside the script and are **not** committed, because redistributing them
